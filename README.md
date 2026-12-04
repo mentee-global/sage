@@ -56,7 +56,7 @@ We'd love to hear from:
 - Researchers working on small models, on-device inference or education
 - Funders who back open, public-interest technology
 
-Write to us at global@menteeglobal.org or visit [menteeglobal.org](https://menteeglobal.org/).
+Write to Juan at juan@menteeglobal.org, connect on [LinkedIn](https://www.linkedin.com/in/juanvelasquezacevedo/), or reach MENTEE at global@menteeglobal.org and [menteeglobal.org](https://menteeglobal.org/).
 
 ## License
 
