@@ -1,71 +1,65 @@
 # Sage
 
-Sage is an offline AI mentor for low-cost phones, built by [MENTEE Global](https://menteeglobal.org/).
+Sage is an AI mentor that works offline on low-cost phones. It's a project with [MENTEE Global](https://menteeglobal.org/).
 
-It is for young people (not children) from low-income communities. It pairs a small open model that runs on the phone with MENTEE's network of human volunteer mentors. Deployment starts in the Middle East and South America.
+Sage helps young people from low-income communities get guidance when they need it, even without internet. A small open model runs right on the phone, and when a question needs a real person, it connects them with a volunteer mentor from MENTEE. We're starting in the Middle East and South America.
 
-Sage is led by [Juan Sebastian Velasquez](https://github.com/Odzen), MENTEE's Director of IT, built in partnership with MENTEE Global and its founder and CEO, Letitia Zwickert.
+Sage is led by [Juan Sebastian Velasquez](https://github.com/Odzen), MENTEE's Director of IT, together with MENTEE's founder and CEO, Letitia Zwickert.
 
-**Status: pre-launch, early stage.** There is no release yet. This repository describes the plan and is where the work will happen in the open.
+**Status:** early stage, nothing released yet. This repo lays out the plan, and the work will happen here in the open.
 
 ## Why MENTEE
 
-Sage is not starting from zero. MENTEE, led by founder and CEO Letitia Zwickert, runs a global mentorship community and received the International Mentoring Association's 2026 Margo Murray Award for Excellent Results in Mentoring at the Societal Level.
+MENTEE is a global community of more than 3,000 members, and in 2026 it received the International Mentoring Association's Margo Murray Award for Excellent Results in Mentoring at the Societal Level.
 
-Its mentorship platform is already in production at [app.menteeglobal.org](https://app.menteeglobal.org/), with more than 900 accounts and over 700 verified users.
+Its mentorship platform is live at [app.menteeglobal.org](https://app.menteeglobal.org/). Sage builds on that platform and on the mentors who are already there.
 
-Sage builds on that platform and on the mentors who already use it.
+## Why offline
 
-## Why local and offline
-
-- **No mobile data needed.** Many of the young people we work with have limited or no data. The model runs on the phone.
-- **Privacy.** Conversations can stay on the device.
-- **Zero cost per query.** No cloud inference bill, so usage does not have to be rationed.
+A lot of the young people we work with have little or no mobile data. If the model runs on the phone, they don't need a connection to use it, their conversations can stay on their device, and every question costs nothing, so nobody has to ration it.
 
 ## How it works
 
 ```mermaid
 flowchart LR
     U[Young person] --> P["Small open model<br/>on the phone (offline)"]
-    P -->|needs a person| M[MENTEE human mentors]
+    P -->|needs a person| M[MENTEE mentors]
     D["Mentoring sessions<br/>shared with consent"] --> F[Fine-tuning]
     F --> P
 ```
 
 1. A small open model runs on a low-cost phone and answers offline.
-2. The model is fine-tuned on mentoring data from MENTEE mentors and mentees who gave consent.
-3. When a question needs a person, Sage hands off to a human mentor in the MENTEE network.
+2. We fine-tune it on mentoring sessions from MENTEE mentors and mentees who agreed to share them.
+3. When a question needs a person, Sage passes it to a mentor in the MENTEE network.
 
-Over the long term we plan to train our own models.
+Longer term, we want to train our own models.
 
 ## Roadmap
 
-No dates are promised. Phases, in order:
+No dates yet. This is the order we plan to work in:
 
-1. **Evaluate candidate models.** Test small open models on low-cost phones for quality, speed, and memory.
-2. **Consented mentoring dataset.** Build a dataset from mentoring sessions where everyone involved agreed to share.
-3. **Pilot.** Run with young people and mentors in the Middle East and South America.
-4. **Our own models.** Train models on what we learn from the pilot.
+1. Test small open models on low-cost phones for quality, speed and memory.
+2. Build a mentoring dataset from sessions where everyone agreed to share.
+3. Run a pilot with young people and mentors in the Middle East and South America.
+4. Train our own models based on what we learn from the pilot.
 
 ## Data
 
-- **Consent first.** Mentoring data is used for training only when the mentor and mentee have agreed to it.
-- **Open by default.** Code is MIT. We aim to share what we build openly.
-- We will publish a full data policy before the pilot starts.
+We only train on mentoring data when both the mentor and the mentee have agreed to it. The code is MIT licensed and we want to share what we build openly. We'll publish a full data policy before the pilot starts.
 
-## Partner with us
+## Get involved
 
-We are looking for:
+We'd love to hear from:
 
-- **Mentors** who want to volunteer on the MENTEE platform.
-- **Organizations** that work with young people and want to run a pilot.
-- **Researchers** in small models, on-device inference, or education.
-- **Funders** who support open, public-interest technology.
+- Mentors who want to volunteer on the MENTEE platform
+- Organizations working with young people that want to run a pilot
+- Researchers working on small models, on-device inference or education
+- Funders who back open, public-interest technology
 
-Reach us through [menteeglobal.org](https://menteeglobal.org/) or at global@menteeglobal.org.
+Write to us at global@menteeglobal.org or visit [menteeglobal.org](https://menteeglobal.org/).
 
 ## License
 
-The code in this repository is available under the [MIT License](LICENSE). The MENTEE name, logo, and program materials are not licensed for reuse.
+The code in this repo is under the [MIT License](LICENSE). The MENTEE name, logo and program materials are not licensed for reuse.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) to get involved.
+See [CONTRIBUTING.md](CONTRIBUTING.md) if you want to help.
