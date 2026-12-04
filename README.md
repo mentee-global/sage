@@ -4,7 +4,7 @@ Sage is an AI mentor that works offline on low-cost phones. It's a project with 
 
 Sage helps young people from low-income communities get guidance when they need it, even without internet. A small open model runs right on the phone, and when a question needs a real person, it connects them with a volunteer mentor from MENTEE. We're starting in the Middle East and South America.
 
-Sage is led by [Juan Sebastian Velasquez](https://github.com/Odzen), MENTEE's Director of IT, together with MENTEE's founder and CEO, Letitia Zwickert.
+Sage is led by [Juan Sebastian Velasquez](https://www.linkedin.com/in/juanvelasquezacevedo/) ([GitHub](https://github.com/Odzen)), MENTEE's Director of IT, together with MENTEE's founder and CEO, [Letitia Zwickert](https://www.linkedin.com/in/letitia-zwickert/).
 
 **Status:** early stage, nothing released yet. This repo lays out the plan, and the work will happen here in the open.
 
